@@ -81,82 +81,35 @@
   </url>
 
   <!-- Artigos do Blog - Perícias & Vistorias (5) -->
-  <url>
-    <loc>https://excellengenharia.com.br/blog/pericia-extrajudicial.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
+<url>
     <loc>https://excellengenharia.com.br/blog/pericia-sobretensoes.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-  <url>
-    <loc>https://excellengenharia.com.br/blog/pericia-cadeia-custodia.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
+<url>
     <loc>https://excellengenharia.com.br/blog/pericia-perito-cpc.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-  <url>
-    <loc>https://excellengenharia.com.br/blog/pericia-nomeacao.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <!-- Artigos do Blog - Assistência Técnica (5) -->
-  <url>
-    <loc>https://excellengenharia.com.br/blog/asst-contestacao-toi.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
+<!-- Artigos do Blog - Assistência Técnica (5) -->
+<url>
     <loc>https://excellengenharia.com.br/blog/asst-engenheiro-advogado.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-  <url>
-    <loc>https://excellengenharia.com.br/blog/asst-impugnar-laudo.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
+<url>
     <loc>https://excellengenharia.com.br/blog/asst-ressarcimento-aneel.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-  <url>
-    <loc>https://excellengenharia.com.br/blog/asst-vistoria.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <!-- Artigos do Blog - Laudos de ICMS (5) -->
-  <url>
-    <loc>https://excellengenharia.com.br/blog/laudo-quem-tem-direito-icms.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
+<!-- Artigos do Blog - Laudos de ICMS (5) -->
+<url>
     <loc>https://excellengenharia.com.br/blog/laudo-icms-energia.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-  <url>
-    <loc>https://excellengenharia.com.br/blog/laudo-estatico-dinamico-icms.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
+<url>
     <loc>https://excellengenharia.com.br/blog/laudo-recuperacao-retroativa.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://excellengenharia.com.br/blog/laudo-atualizacao.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
