@@ -350,3 +350,11 @@ textarea.form-control{min-height:140px;resize:vertical}
 .ex-feature-grid h3{font-size:1.2rem}
 .ex-feature-grid p{font-size:.98rem;line-height:1.72}
 @media(max-width:600px){.ex-feature-grid{grid-template-columns:1fr}.ex-feature-grid article{padding:1.5rem}}
+
+
+/* EXCELL — dropdown desktop: largura pelo conteúdo e itens sem quebra ou deslocamento no hover */
+@media(min-width:901px){
+  .dropdown-menu{width:max-content;min-width:max-content}
+  .dropdown-menu a{white-space:nowrap}
+  .dropdown-menu a:hover{padding-left:1.25rem}
+}
